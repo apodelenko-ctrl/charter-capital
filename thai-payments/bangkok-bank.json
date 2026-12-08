@@ -2,10 +2,10 @@
   "provider": "Bangkok Bank",
   "pair": "USD/THB",
   "type": "sight-bill-buying",
-  "rate": 33.81,
-  "sellingRate": 34.21,
-  "publishedAt": "2026-12-04T14:00:00+07:00",
-  "checkedAt": "2026-12-06T16:52:29.360Z",
+  "rate": 33.65,
+  "sellingRate": 34.05,
+  "publishedAt": "2026-12-08T16:50:00+07:00",
+  "checkedAt": "2026-12-08T20:05:24.630Z",
   "source": "https://www.bangkokbank.com/en/Personal/Other-Services/View-Rates/Foreign-Exchange-Rates",
   "url": "https://www.bangkokbank.com/en/Personal/Other-Services/View-Rates/Foreign-Exchange-Rates"
 }
