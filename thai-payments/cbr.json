@@ -1,10 +1,10 @@
 {
   "currency": "USD",
-  "rate": 83.2502,
-  "thbRub": 2.44897,
-  "date": "2026-12-08",
-  "checkedFor": "2026-12-08",
-  "verifiedAt": "2026-12-08T20:04:36.954520+00:00",
-  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=08/12/2026",
-  "url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=08.12.2026"
+  "rate": 83.3603,
+  "thbRub": 2.45372,
+  "date": "2026-12-16",
+  "checkedFor": "2026-12-16",
+  "verifiedAt": "2026-12-16T18:41:42.634223+00:00",
+  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=16/12/2026",
+  "url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=16.12.2026"
 }
