@@ -1,11 +1,15 @@
 {
   "version": 1,
   "day": "2026-12-22",
-  "status": "committed",
+  "status": "published",
   "origin": "verified",
   "committedAt": "2026-12-22T15:37:29.878Z",
   "rateHashes": {
     "cbr.json": "ba27aed4c0e206a9be53c3938299b87e71906986c9d65605fa268da13d2b4a38",
     "bangkok-bank.json": "05c622513cf5c63623718cb0f067059e7a0e37f7370d7b6ef8de522931570d8a"
-  }
+  },
+  "rateRevision": "35591d249dd3d1cb4adfa1853a9333d4effb8b7c",
+  "publishedRevision": "35591d249dd3d1cb4adfa1853a9333d4effb8b7c",
+  "confirmedAt": "2026-12-22T15:38:44.516Z",
+  "completedDay": "2026-12-22"
 }
