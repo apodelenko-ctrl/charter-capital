@@ -3,8 +3,8 @@
   "rate": 81.904,
   "thbRub": 2.41121,
   "date": "2026-12-26",
-  "checkedFor": "2026-12-26",
-  "verifiedAt": "2026-12-26T14:43:12.732602+00:00",
-  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=26/12/2026",
-  "url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=26.12.2026"
+  "checkedFor": "2026-12-27",
+  "verifiedAt": "2026-12-27T15:07:38.639223+00:00",
+  "source": "https://www.cbr.ru/scripts/XML_daily.asp?date_req=27/12/2026",
+  "url": "https://www.cbr.ru/currency_base/daily/?UniDbQuery.Posted=True&UniDbQuery.To=27.12.2026"
 }
